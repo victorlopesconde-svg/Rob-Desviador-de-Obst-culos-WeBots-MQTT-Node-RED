@@ -1,0 +1,25 @@
+# Webots: binários compilados
+controllers/*/build/
+controllers/*/epuck_avoid
+*.o
+*.d
+
+# Gerado em tempo de execução pelo controlador
+status.txt
+
+# Cache do Webots (arquivos ocultos do mundo)
+worlds/.*.wbproj
+worlds/.*.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Gravações originais (pesadas)
+*.mov
